@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+firebase-debug.log
+firebase.json
+.firebaserc
+.idea/
+.vscode/
+.DS_Store
+artifacts/
+cache/
+coverage/
+typechain/
+*.tsbuildinfo
+webaverse/
+
